@@ -1,13 +1,17 @@
+<p align="center">
+  <img src="assets/cover.png" alt="Cover: the same armchair as a point cloud, as voxels and as a solid object" width="100%" />
+</p>
+
 # 3D-Object-Classification
 
 Nowadays, the identification and understanding of 3D objects in real-world environments has a wide range of applications, including robotics and human-computer interaction. This is typically addressed using Deep Learning techniques that deal with 3D volumetric data, as they are generally able to outperform standard Machine Learning tools.
  
  
-In this work, we experiment with several architectures based on Convolutional Neural Networks with the aim of classifying 3D objects. We run our tests on the ModelNet40 dataset, one of the most popular benchmark in the context of 3D object recognition. 
+In this work, we experiment with several architectures based on Convolutional Neural Networks with the aim of classifying 3D objects. We run our tests on the ModelNet40 dataset, one of the most popular benchmarks in the context of 3D object recognition. 
 
 First we compare the effectiveness of Point Clouds and Voxel grids, inspecting pros and cons of these representations. We see how, for instance, the more accurate representation obtained via PC does not lead to better performance when dealing with CNNs, unless you have very large memory capacities. 
 
-Then, we build an Autoencoder in order to retrieve an high-dimensional embedding of the input data. We show that the application of simple ML techniques, such as SVM, on these intermediate representations can lead to state-of-the-art performances and codewords could be used for compression purposes. Finally, we provide a visual representation of the encoded features through t-SNE.
+Then, we build an Autoencoder in order to retrieve a high-dimensional embedding of the input data. We show that the application of simple ML techniques, such as SVM, on these intermediate representations can lead to state-of-the-art performances and codewords could be used for compression purposes. Finally, we provide a visual representation of the encoded features through t-SNE.
  
  
  
@@ -15,7 +19,7 @@ Then, we build an Autoencoder in order to retrieve an high-dimensional embedding
 We employ the [ModelNet40](https://modelnet.cs.princeton.edu/)[1] dataset for our experiments. The dataset contains 12,311 3D models of 40 categories. The models are represented as point clouds with 3D coordinates and 3D normals.
 Example of the dataset:
 
-<p align="float">
+<p align="center">
   <img src="imgs/meshes/plant.png" width="100" title="Task">
   <img src="imgs/meshes/bottle.png" width="80" title="Task">
     <img src="imgs/meshes/car_2.png" width="180" title="Task">
@@ -38,7 +42,7 @@ A generic example of the pipeline is shown below:
 
 <p align="center">
   <img src="imgs/nets/pipeline.png" width="1000" title="Task">
->
+</p>
 
 ## Architectures
 We test two main architectures for 3D object classification: one based on PointCloud data and one based on Voxel data.
@@ -101,7 +105,7 @@ The results of the autoencoder are shown in the following table:
 
 [5] C. R. Qi, H. Su, K. Mo, and L. J. Guibas, “Pointnet: Deep learning on point sets for 3d classification and segmentation,” CoRR, vol. abs/1612.00593, 2016.
 
-[6] Yang Yaoqing, Feng Chen, Shen Yiru and Tian Dong, *FoldingNet: Point Cloud Auto-encoder via Deep Grid Deformation*, on Computer Vision and Pattern Recognition (cs.CV), FOS: Computer and information sciences, FOS: Computer and information sciences
+[6] Yang Yaoqing, Feng Chen, Shen Yiru and Tian Dong, *FoldingNet: Point Cloud Auto-encoder via Deep Grid Deformation*, in Computer Vision and Pattern Recognition (cs.CV)
 
-## inspiring projects
+## Inspiring projects
 **pointnet2**: https://github.com/charlesq34/pointnet2
