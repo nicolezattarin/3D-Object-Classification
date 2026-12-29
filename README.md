@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/cover.png" alt="Cover: the same armchair as a point cloud, as voxels and as a solid object" width="100%" />
+  <img src="assets/cover.png" alt="A chair drawn as a point cloud and as a grid of voxels" width="100%" />
 </p>
 
 # 3D-Object-Classification
